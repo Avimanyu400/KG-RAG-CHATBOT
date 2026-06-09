@@ -1,0 +1,10 @@
+pandas
+langchain-neo4j
+langchain-community
+python-dotenv
+langchain-google-genai
+fastapi
+uvicorn
+gradio
+transformers
+langchain

@@ -1,0 +1,250 @@
+Subject,Predicate,Object
+Type 2 Diabetes,HAS_SYMPTOM,polyuria
+Type 2 Diabetes,HAS_SYMPTOM,polydipsia
+Type 2 Diabetes,HAS_SYMPTOM,polyphagia
+Type 2 Diabetes,HAS_MECHANISM,insulin resistance
+Type 2 Diabetes,HAS_MECHANISM,insulin deficiency
+Type 2 Diabetes,TREATED_BY,Metformin
+Type 2 Diabetes,RISK_FACTOR_FOR,Coronary artery disease
+Type 2 Diabetes,RISK_FACTOR_FOR,CKD
+Type 2 Diabetes,COMORBID_WITH,Hypertension
+Metformin,TREATS,Type 2 Diabetes
+Metformin,INHIBITS,hepatic glucose production
+Metformin,IMPROVES,insulin sensitivity
+Metformin,REDUCES_RISK_OF,Alzheimer's disease
+Insulin therapy,TREATS,Type 1 Diabetes
+Type 1 Diabetes,REQUIRES,Insulin therapy
+glargine,IS_TYPE_OF,basal insulin
+basal insulin,PROVIDES,24-hour coverage
+Diabetic ketoacidosis,HAS_SYMPTOM,hyperglycemia
+Diabetic ketoacidosis,HAS_SYMPTOM,ketosis
+Diabetic ketoacidosis,HAS_SYMPTOM,metabolic acidosis
+Diabetic ketoacidosis,IS_COMPLICATION_OF,Diabetes
+empagliflozin,IS_TYPE_OF,SGLT2 inhibitors
+SGLT2 inhibitors,TREATS,Type 2 Diabetes
+SGLT2 inhibitors,PROVIDES,cardiovascular protection
+SGLT2 inhibitors,PROVIDES,renal protection
+SGLT2 inhibitors,REDUCES,blood glucose
+Hypertension,HAS_SYMPTOM,headaches
+Hypertension,HAS_SYMPTOM,shortness of breath
+Hypertension,HAS_SYMPTOM,nosebleeds
+Hypertension,DEFINED_BY,blood pressure above 130/80 mmHg
+Hypertension,CAUSES,CKD
+Hypertension,CAUSES,stroke
+Hypertension,CAUSES,myocardial infarction
+Hypertension,CAUSES,heart failure
+Hypertension,CAUSES,chronic kidney disease
+Hypertension,RISK_FACTOR_FOR,Heart failure
+Hypertension,RISK_FACTOR_FOR,CKD
+Hypertension,RISK_FACTOR_FOR,stroke
+Hypertension,ACCELERATES,atherosclerosis
+lisinopril,IS_TYPE_OF,ACE inhibitors
+ACE inhibitors,TREATS,Hypertension
+ACE inhibitors,TREATS,Heart failure
+ACE inhibitors,TREATS,diabetic nephropathy
+ACE inhibitors,IMPROVES,cardiac output
+ACE inhibitors,REDUCES,afterload
+ACE inhibitors,REDUCES,intraglomerular pressure
+ACE inhibitors,BLOCKS,RAAS
+ACE inhibitors,BLOCKS,angiotensin I conversion
+ACE inhibitors,CAUSES,vasodilation
+ACE inhibitors,SLOWS_PROGRESSION_OF,CKD
+metoprolol,IS_TYPE_OF,Beta-blockers
+Beta-blockers,TREATS,Hypertension
+Beta-blockers,REDUCES,heart rate
+Beta-blockers,REDUCES,cardiac output
+amlodipine,IS_TYPE_OF,Calcium channel blockers
+Calcium channel blockers,TREATS,Hypertension
+Calcium channel blockers,REDUCES,blood pressure
+Calcium channel blockers,BLOCKS,calcium entry
+Coronary artery disease,HAS_SYMPTOM,shortness of breath
+Coronary artery disease,HAS_SYMPTOM,angina
+Coronary artery disease,HAS_SYMPTOM,fatigue
+Coronary artery disease,CAUSED_BY,atherosclerosis
+Coronary artery disease,RISK_FACTOR_FOR,Heart failure
+atherosclerosis,INVOLVES,cholesterol plaques
+atherosclerosis,INCREASES_RISK_OF,Coronary artery disease
+atherosclerosis,INCREASES_RISK_OF,stroke
+cholesterol plaques,BUILD_UP_IN,coronary arteries
+atorvastatin,IS_TYPE_OF,Statins
+Statins,TREATS,Coronary artery disease
+Statins,INHIBITS,HMG-CoA reductase
+Statins,LOWERS,LDL cholesterol
+PCI,TREATS,Coronary artery disease
+PCI,IS_TYPE_OF,revascularization
+PCI,USES,stent
+Aspirin,TREATS,Coronary artery disease
+Aspirin,REDUCES,platelet aggregation
+Aspirin,PREVENTS,thrombosis
+Heart failure,HAS_SYMPTOM,fatigue
+Heart failure,HAS_SYMPTOM,dyspnea
+Heart failure,HAS_SYMPTOM,edema
+Heart failure,HAS_MECHANISM,cardiac pump dysfunction
+Heart failure,CAUSED_BY,Hypertension
+Heart failure,CAUSED_BY,Coronary artery disease
+furosemide,IS_TYPE_OF,Loop diuretics
+furosemide,PROMOTES,sodium excretion
+furosemide,PROMOTES,water excretion
+Loop diuretics,TREATS,Heart failure
+ARBs,TREATS,Heart failure
+ARBs,SLOWS_PROGRESSION_OF,CKD
+Asthma,HAS_SYMPTOM,wheezing
+Asthma,HAS_SYMPTOM,breathlessness
+Asthma,HAS_SYMPTOM,chest tightness
+Asthma,HAS_SYMPTOM,coughing
+Asthma,IS_TYPE_OF,chronic inflammatory disease
+Asthma,RELATED_TO,COPD
+budesonide,IS_TYPE_OF,Inhaled corticosteroids
+Inhaled corticosteroids,TREATS,Asthma
+Inhaled corticosteroids,REDUCES,airway inflammation
+salbutamol,IS_TYPE_OF,SABAs
+SABAs,TREATS,acute asthma attack
+SABAs,CAUSES,bronchodilation
+allergens,TRIGGERS,Asthma
+respiratory infections,TRIGGERS,Asthma
+exercise,TRIGGERS,Asthma
+tobacco smoke,TRIGGERS,Asthma
+omalizumab,TREATS,severe allergic asthma
+omalizumab,IS_TYPE_OF,Biologics
+omalizumab,TARGETS,IgE antibodies
+COPD,HAS_SYMPTOM,dyspnea
+COPD,HAS_SYMPTOM,wheezing
+COPD,HAS_SYMPTOM,chronic cough
+COPD,HAS_SYMPTOM,sputum production
+COPD,CAUSED_BY,smoking
+COPD,INCLUDES,chronic bronchitis
+COPD,INCLUDES,emphysema
+COPD,RISK_FACTOR_FOR,Lung cancer
+LABAs,TREATS,COPD
+LABAs,IS_TYPE_OF,bronchodilators
+LAMAs,TREATS,COPD
+LAMAs,IS_TYPE_OF,bronchodilators
+Alzheimer's disease,HAS_SYMPTOM,memory loss
+Alzheimer's disease,HAS_SYMPTOM,cognitive decline
+Alzheimer's disease,HAS_SYMPTOM,behavioral changes
+Alzheimer's disease,IS_CAUSE_OF,dementia
+Alzheimer's disease,HAS_PATHOLOGY,neurofibrillary tangles
+Alzheimer's disease,HAS_PATHOLOGY,amyloid beta plaques
+Alzheimer's disease,COMORBID_WITH,Major depressive disorder
+neurofibrillary tangles,COMPOSED_OF,tau protein
+neuronal death,CAUSED_BY,amyloid beta plaques
+donepezil,TREATS,Parkinson's disease dementia
+donepezil,IS_TYPE_OF,Cholinesterase inhibitors
+rivastigmine,IS_TYPE_OF,Cholinesterase inhibitors
+Cholinesterase inhibitors,TREATS,Alzheimer's disease
+Cholinesterase inhibitors,PREVENTS_BREAKDOWN_OF,acetylcholine
+Memantine,TREATS,Alzheimer's disease
+Memantine,REDUCES,glutamate excitotoxicity
+Memantine,ANTAGONIZES,NMDA receptor
+Rheumatoid arthritis,HAS_SYMPTOM,joint inflammation
+Rheumatoid arthritis,HAS_SYMPTOM,joint pain
+Rheumatoid arthritis,HAS_SYMPTOM,stiffness
+Rheumatoid arthritis,HAS_SYMPTOM,swelling
+Rheumatoid arthritis,IS_TYPE_OF,autoimmune disease
+Rheumatoid arthritis,INCREASES_RISK_OF,Coronary artery disease
+Methotrexate,TREATS,Rheumatoid arthritis
+Methotrexate,IS_TYPE_OF,DMARDs
+Methotrexate,REDUCES,joint damage
+Methotrexate,SUPPRESSES,immune activity
+adalimumab,IS_TYPE_OF,TNF inhibitors
+TNF inhibitors,TREATS,Rheumatoid arthritis
+TNF inhibitors,REDUCES,inflammation
+TNF inhibitors,BLOCKS,tumor necrosis factor
+Major depressive disorder,HAS_SYMPTOM,fatigue
+Major depressive disorder,HAS_SYMPTOM,low mood
+Major depressive disorder,HAS_SYMPTOM,anhedonia
+Major depressive disorder,HAS_SYMPTOM,sleep disturbances
+Major depressive disorder,HAS_SYMPTOM,cognitive impairment
+Major depressive disorder,WORSENS,Hypertension
+Major depressive disorder,WORSENS,Coronary artery disease
+Major depressive disorder,COMORBID_WITH,Heart failure
+Major depressive disorder,COMORBID_WITH,Parkinson's disease
+Major depressive disorder,COMORBID_WITH,Diabetes
+fluoxetine,IS_TYPE_OF,SSRIs
+sertraline,IS_TYPE_OF,SSRIs
+SSRIs,TREATS,Major depressive disorder
+SSRIs,INHIBITS,serotonin reuptake
+SSRIs,INCREASES,synaptic serotonin
+CBT,TREATS,Major depressive disorder
+CBT,IS_TYPE_OF,psychotherapy
+CBT,MODIFIES,negative thought patterns
+Parkinson's disease,HAS_SYMPTOM,tremor
+Parkinson's disease,HAS_SYMPTOM,rigidity
+Parkinson's disease,HAS_SYMPTOM,bradykinesia
+Parkinson's disease,HAS_SYMPTOM,postural instability
+Parkinson's disease,CAUSED_BY,loss of dopaminergic neurons
+Parkinson's disease,COMORBID_WITH,Major depressive disorder
+dopaminergic neurons,LOCATED_IN,substantia nigra
+neuronal loss,DEPLETES,dopamine
+dopamine,DEPLETED_IN,striatum
+Levodopa,TREATS,Parkinson's disease
+Levodopa,COMBINED_WITH,carbidopa
+Levodopa,REPLENISHES,dopamine
+SLE,HAS_SYMPTOM,fatigue
+SLE,HAS_SYMPTOM,butterfly rash
+SLE,HAS_SYMPTOM,photosensitivity
+SLE,HAS_SYMPTOM,arthritis
+SLE,IS_TYPE_OF,autoimmune disease
+SLE,CAUSES,CKD
+SLE,AFFECTS,skin
+SLE,AFFECTS,joints
+SLE,AFFECTS,kidneys
+SLE,AFFECTS,nervous system
+Hydroxychloroquine,TREATS,SLE
+Hydroxychloroquine,REDUCES,disease flares
+Hydroxychloroquine,REDUCES,organ damage
+CKD,HAS_SYMPTOM,fatigue
+CKD,HAS_SYMPTOM,edema
+CKD,HAS_SYMPTOM,decreased urine output
+CKD,CAUSED_BY,Hypertension
+CKD,CAUSED_BY,Diabetes
+CKD,INVOLVES,progressive kidney function loss
+CKD,INCREASES_RISK_OF,cardiovascular disease
+CKD,PRODUCES,uremic toxins
+Diabetes,CAUSES,CKD
+Diabetes,CAUSES,diabetic nephropathy
+Diabetes,CAUSES,peripheral neuropathy
+Diabetes,CAUSES,diabetic retinopathy
+ischemic stroke,HAS_SYMPTOM,weakness
+ischemic stroke,HAS_SYMPTOM,speech problems
+ischemic stroke,HAS_SYMPTOM,visual changes
+ischemic stroke,CAUSED_BY,blood clot
+blood clot,BLOCKS,cerebral blood flow
+tPA,TREATS,ischemic stroke
+tPA,IS_TYPE_OF,thrombolytic
+tPA,ADMINISTERED_WITHIN,4.5 hours
+atrial fibrillation,RISK_FACTOR_FOR,cardioembolic stroke
+warfarin,IS_TYPE_OF,anticoagulant
+warfarin,PREVENTS,cardioembolic stroke
+direct oral anticoagulants,PREVENTS,cardioembolic stroke
+Lung cancer,HAS_SYMPTOM,dyspnea
+Lung cancer,HAS_SYMPTOM,cough
+Lung cancer,HAS_SYMPTOM,hemoptysis
+Lung cancer,HAS_SYMPTOM,weight loss
+Lung cancer,CAUSED_BY,tobacco smoking
+erlotinib,TREATS,non-small cell lung cancer
+erlotinib,IS_TYPE_OF,EGFR-targeted therapies
+erlotinib,TARGETS,EGFR mutations
+pembrolizumab,TREATS,Lung cancer
+pembrolizumab,IS_TYPE_OF,PD-1 inhibitors
+PD-1 inhibitors,ENHANCES,anti-tumor immunity
+Obesity,RISK_FACTOR_FOR,Type 2 Diabetes
+Obesity,RISK_FACTOR_FOR,Hypertension
+Obesity,RISK_FACTOR_FOR,Coronary artery disease
+Obesity,RISK_FACTOR_FOR,sleep apnea
+Smoking,RISK_FACTOR_FOR,COPD
+Smoking,RISK_FACTOR_FOR,Lung cancer
+Smoking,WORSENS,cardiovascular disease
+chronic inflammation,MECHANISM_OF,atherosclerosis
+chronic inflammation,MECHANISM_OF,Alzheimer's disease
+chronic inflammation,MECHANISM_OF,Rheumatoid arthritis
+chronic inflammation,MECHANISM_OF,SLE
+uremic toxins,ACCELERATES,atherosclerosis
+RAAS,INVOLVED_IN,Hypertension
+RAAS,INVOLVED_IN,Heart failure
+RAAS,INVOLVED_IN,diabetic nephropathy
+stroke,CAUSED_BY,Hypertension
+stroke,CAUSED_BY,atrial fibrillation
+statins,TREATS,Coronary artery disease
+statins,REDUCES_RISK_OF,Alzheimer's disease
+statins,REDUCES_RISK_OF,stroke
